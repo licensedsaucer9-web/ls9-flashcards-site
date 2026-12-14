@@ -1,1 +1,15 @@
-if(!self.define){let e,d={};const i=(i,n)=>(i=new URL(i+".js",n).href,d[i]||new Promise(d=>{if("document"in self){const e=document.createElement("script");e.src=i,e.onload=d,document.head.appendChild(e)}else e=i,importScripts(i),d()}).then(()=>{let e=d[i];if(!e)throw new Error(`Module ${i} didn’t register its module`);return e}));self.define=(n,s)=>{const r=e||("document"in self?document.currentScript.src:"")||location.href;if(d[r])return;let c={};const o=e=>i(e,r),l={module:{uri:r},exports:c,require:o};d[r]=Promise.all(n.map(e=>l[e]||o(e))).then(e=>(s(...e),c))}}define(["./workbox-2fbc6a65"],function(e){"use strict";self.addEventListener("message",e=>{e.data&&"SKIP_WAITING"===e.data.type&&self.skipWaiting()}),e.precacheAndRoute([{url:"pwa-512.png",revision:"e8b38b8bd0c3494ccdcdc402d3d32f76"},{url:"pwa-512-maskable.png",revision:"eb1339e997f57c05fff6b3698d5061c8"},{url:"pwa-192.png",revision:"4b198cdc2146896d359a2eb110d9d67c"},{url:"manifest.webmanifest",revision:"5b6e545b72a72f73815064d464dd5f1a"},{url:"index.html",revision:"5ef1eb394114e908a9946deadabf0080"},{url:"favicon.svg",revision:"02d21598d28035d914e977d190d667bc"},{url:"apple-touch-icon.png",revision:"9deb7bec0ccdf96b3c3db8ce9c8dfad2"},{url:"app-icon.svg",revision:"858eb1fd32f9060dd65594298814e729"},{url:"app-icon-maskable.svg",revision:"b0436f3d8772731c8ca354b69990d3a5"},{url:"assets/workbox-window.prod.es5-Bd17z0YL.js",revision:null},{url:"assets/index-Dxy9nrT3.css",revision:null},{url:"assets/index-CWSiFfId.js",revision:null},{url:"apple-touch-icon.png",revision:"9deb7bec0ccdf96b3c3db8ce9c8dfad2"},{url:"favicon.svg",revision:"02d21598d28035d914e977d190d667bc"},{url:"pwa-192.png",revision:"4b198cdc2146896d359a2eb110d9d67c"},{url:"pwa-512-maskable.png",revision:"eb1339e997f57c05fff6b3698d5061c8"},{url:"pwa-512.png",revision:"e8b38b8bd0c3494ccdcdc402d3d32f76"},{url:"manifest.webmanifest",revision:"5b6e545b72a72f73815064d464dd5f1a"}],{}),e.cleanupOutdatedCaches(),e.registerRoute(new e.NavigationRoute(e.createHandlerBoundToURL("index.html"),{denylist:[/\/auth-spike(?:-prod)?\//]}))});
+// Replaces the service worker of a retired preview (#118). A browser that still has the old worker
+// installed fetches this file at the same URL, so the worker removes only its own scope's caches,
+// unregisters itself and sends open tabs to the real app. Caches are shared by the whole origin, so
+// only workbox precache names that end in this scope are touched.
+self.addEventListener('install', () => self.skipWaiting())
+self.addEventListener('activate', event => {
+  event.waitUntil((async () => {
+    const scope = self.registration.scope
+    for (const name of await caches.keys()) if (name.endsWith(scope)) await caches.delete(name)
+    const tabs = await self.clients.matchAll({ type: 'window' })
+    await self.registration.unregister()
+    const home = new URL('../', scope).href
+    for (const tab of tabs) tab.navigate(home).catch(() => {})
+  })())
+})
