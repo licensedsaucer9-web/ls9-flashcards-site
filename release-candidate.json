@@ -3,7 +3,7 @@
   "release": {
     "schema": 1,
     "version": "1.5.0",
-    "sourceCommit": "4d722d491e003af16267a625f1303f9eba1584ca",
+    "sourceCommit": "99ca33ed524abedf33e20f34c77a627a9061f31c",
     "sourceDirty": false,
     "basePath": "/ls9-flashcards-site/",
     "backend": "firebase",
@@ -18,19 +18,19 @@
     "app-icon.svg": "629531c35e46fe0983fc916d50050138aa716b55cb5a9cf169736a47e8ae0244",
     "apple-touch-icon.png": "219e6e2dab985b8948378977744785863a59dfcd4698302d2375f72339ce1eb9",
     "assets/index-CRimJkm1.css": "5bdb92c2ec6a12275dc8018cdf02e61a4fbce5743ee98a14a392e1d6f6af3188",
-    "assets/index-DybBlCtx.js": "bdcd829c419379a933c0c2120a552a7d1133af77352b636288d916c92bd56498",
+    "assets/index-bOvL1DqB.js": "4e96e637fb49331e85215ec385e950d8c9d09aab33fc95d2ba5f8a92003df129",
     "assets/workbox-window.prod.es5-Bd17z0YL.js": "17bcc17d60dc78f927834b880c39649b03af46fd1f5cdbb8c42c5ae2b515dce9",
     "favicon.svg": "d4b6e4727eb75bd9137286025ab9a2d383a8cdc3b7033e2fe44460b41693100d",
-    "index.html": "2fc77f592b2f9be5fbe429e3742f14f95007b17401370c3236a61e6ded8dc50e",
+    "index.html": "9f60d3c92d4a4858926bd2b775698572c39ea1da8e20e8e06fe892015d085995",
     "manifest.webmanifest": "9e789852d6ddbdb7f2f277fa4ae24f38d1e1b76c24d400913410e0c0f9427888",
     "pwa-192.png": "d8e2f5f6e6660e770aa5477bdcaeaa6dc11fbc2dc70dff2385fe5a56c8ec39bb",
     "pwa-512-maskable.png": "9b9760102ba8c8873bcf6dac3a4bebbf396bd4c2176de74a659c2abacf5d3db7",
     "pwa-512.png": "38f560b16ea479a147a8a0b8337f5f613df8e98f77ecddd0d80ed8e270c91286",
-    "release.json": "5c2e2c315fe0c990dea69080ad49ebab8f8ce5696c92fca416394c9915f87fd3",
+    "release.json": "1c4dc0188382fddadf6ea2fdaedda86c7505f30264ed6f04e9162aae3e1fe1c2",
     "sample.csv": "eb1c1f2f0ad2279c670e021913b90948d8fbe2c391783731c244b18e3d5c7b80",
     "speech-test.html": "684ad599fe04d36f53e83089a7319e22e0f6282344e4ff6c7409739c6c5533be",
-    "sw.js": "849568b7df6d247e41ec4d0d20d17e18277ddf975072175b98f3ad7dfdea6ed6",
+    "sw.js": "cda9ef5cf66afc61fa677622ab35832bb921e4c8783f2588ab42f3cc5fe5168c",
     "workbox-2fbc6a65.js": "39c2e6ae44c3f29666f6a328b6523bf13a053a1d95c74af8ddea82b1045b0b6e"
   },
-  "sha256": "5427bb397b578d96e7faaf7fb19a9078b4337871066af92bb298534ec0b878e9"
+  "sha256": "77c25e7385fe861eb267362ae9d42a4ec5a96717a16a0d49befc04362a330420"
 }
