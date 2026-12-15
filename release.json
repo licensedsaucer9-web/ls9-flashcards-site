@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": "1.5.0",
-  "sourceCommit": "6e46e5a89181238841eada973ace416fd0953612",
+  "sourceCommit": "fa01531b1a2e79ec013bb71e1a377840c83068d5",
   "sourceDirty": false,
   "basePath": "/ls9-flashcards-site/",
   "backend": "firebase",
