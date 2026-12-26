@@ -3,7 +3,7 @@
   "release": {
     "schema": 1,
     "version": "1.5.0",
-    "sourceCommit": "fa01531b1a2e79ec013bb71e1a377840c83068d5",
+    "sourceCommit": "63e9bd92249a70a59aa8883f34c6a2c0ba7792f6",
     "sourceDirty": false,
     "basePath": "/ls9-flashcards-site/",
     "backend": "firebase",
@@ -17,20 +17,20 @@
     "app-icon-maskable.svg": "d2e8052c9b5ea8be36d0210d6fc3944121bfbd635a45fe863439145cc3b29423",
     "app-icon.svg": "629531c35e46fe0983fc916d50050138aa716b55cb5a9cf169736a47e8ae0244",
     "apple-touch-icon.png": "219e6e2dab985b8948378977744785863a59dfcd4698302d2375f72339ce1eb9",
+    "assets/index-C6IOKQtv.js": "9b5c9b3e7ac7e7a0b70dde983d50380cf116dd479a99f4e7a2dbddf0111d981e",
     "assets/index-CRimJkm1.css": "5bdb92c2ec6a12275dc8018cdf02e61a4fbce5743ee98a14a392e1d6f6af3188",
-    "assets/index-gj58OAyC.js": "31a719f80a4602015261dc46d5eaff5e80430862235b50a3fc1604e3b6ed54cd",
     "assets/workbox-window.prod.es5-Bd17z0YL.js": "17bcc17d60dc78f927834b880c39649b03af46fd1f5cdbb8c42c5ae2b515dce9",
     "favicon.svg": "d4b6e4727eb75bd9137286025ab9a2d383a8cdc3b7033e2fe44460b41693100d",
-    "index.html": "25934731383a5b4ce827a79536807e880aab2cd9bd7d3e4452aac56924cb239a",
+    "index.html": "adafa37d7749850e2258478331b1a619ec8dcffb765708a9f736464a083ea612",
     "manifest.webmanifest": "9e789852d6ddbdb7f2f277fa4ae24f38d1e1b76c24d400913410e0c0f9427888",
     "pwa-192.png": "d8e2f5f6e6660e770aa5477bdcaeaa6dc11fbc2dc70dff2385fe5a56c8ec39bb",
     "pwa-512-maskable.png": "9b9760102ba8c8873bcf6dac3a4bebbf396bd4c2176de74a659c2abacf5d3db7",
     "pwa-512.png": "38f560b16ea479a147a8a0b8337f5f613df8e98f77ecddd0d80ed8e270c91286",
-    "release.json": "9c41fda5dbe1951fe145b0ce307f6a60b751e5b80b70332309eeb861bfd15132",
+    "release.json": "2f4ed30ef506733310df27300907558301346740dcaa9756f8f436f0965c2cc1",
     "sample.csv": "eb1c1f2f0ad2279c670e021913b90948d8fbe2c391783731c244b18e3d5c7b80",
     "speech-test.html": "684ad599fe04d36f53e83089a7319e22e0f6282344e4ff6c7409739c6c5533be",
-    "sw.js": "1457f60b3395d9e654770f1fac4268f16c87ee26d918d7342aeeb9bf8b5a79c3",
+    "sw.js": "cee519c774bb627686bcf250a6c4be0aa39d589eead0903c3b52a170ea62a7c4",
     "workbox-2fbc6a65.js": "39c2e6ae44c3f29666f6a328b6523bf13a053a1d95c74af8ddea82b1045b0b6e"
   },
-  "sha256": "9419910ce908e582ad7b09419bcac7549c1ca11e35e5b3d52569aa642220d446"
+  "sha256": "fdc611aa839f7f94726a520e6c4efd664affa69c04b07eab8ad7ba120a7999d1"
 }
